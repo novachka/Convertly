@@ -8,7 +8,7 @@ With a clean interface and straightforward workflow, Convertly lets users conver
 
 ## Preview
 
-🌐 **Live Demo:** [Your GitHub Pages URL]
+🌐 **Live Demo:** https://novachka.github.io/Convertly/
 
 ## Features
 

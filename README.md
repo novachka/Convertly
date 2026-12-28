@@ -10,6 +10,10 @@ With a clean interface and straightforward workflow, Convertly lets users conver
 
 🌐 **Live Demo:** https://novachka.github.io/Convertly/
 
+<img width="1895" height="953" alt="gambar" src="https://github.com/user-attachments/assets/66de2325-73bc-4304-bcc4-03aba88960e3" />
+<img width="1894" height="950" alt="gambar" src="https://github.com/user-attachments/assets/d678c376-6e62-4fbc-92e9-0a1fe691f8ce" />
+
+
 ## Features
 
 - **Simple Interface** – Clean, minimal, and easy-to-use design.

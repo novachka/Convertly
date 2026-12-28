@@ -928,7 +928,6 @@ button.gbtn:active{transform:scale(.99) !important}
 <footer id="about"><div class="shell foot"><span>© 2026 Convertly. Made for files that need to go places.</span><span>Simple tools. Clear results. Supported files are processed locally in this demo.</span></div></footer>
 <script>
 
-// Theme switch: light is the first-visit default; remember the user's choice.
 (() => {
   const body=document.body,button=document.getElementById('themeToggle');
   if(!button)return;
@@ -996,7 +995,6 @@ async function convertFiles(){
 }
 document.getElementById('download').onclick=()=>{if(!outputBlob)return;const url=URL.createObjectURL(outputBlob);const a=document.createElement('a');a.href=url;a.download=outputName;a.click();setTimeout(()=>URL.revokeObjectURL(url),1000)};
 
-// Reveal content gently as each section enters the viewport.
 const revealSections = document.querySelectorAll('.info-section');
 if ('IntersectionObserver' in window) {
   const revealObserver = new IntersectionObserver(entries => {
@@ -1013,7 +1011,6 @@ if ('IntersectionObserver' in window) {
 }
 
 
-// WebGL particle vortex: dense, continuous monochrome ribbons around a luminous core.
 (() => {
   const canvas = document.getElementById('particleField');
   if (!canvas) return;
@@ -1026,7 +1023,6 @@ if ('IntersectionObserver' in window) {
     premultipliedAlpha:false, powerPreference:'low-power'
   });
 
-  // Structured 2D fallback: still draws curved particle filaments, not a star field.
   if (!gl) {
     const ctx = canvas.getContext('2d');
     let w=0,h=0,dpr=1,points=[];
@@ -1061,8 +1057,6 @@ if ('IntersectionObserver' in window) {
     return;
   }
 
-  // All motion is computed on the GPU, so the particle count can stay high.
-  // a_seed: x = position on path, y = which path, z/w = random spread
   const vertex = `
     precision highp float;
     attribute vec4 a_seed;
@@ -1081,10 +1075,7 @@ if ('IntersectionObserver' in window) {
       vec3 g=normalize(noise+.001)*sqrt(-2.0*log(max(hash(r1*53.1+r2*7.7),.002)));
       vec3 p; float alpha, size=1.0+k*1.2;
 
-      // Use the same particle composition in both themes.
-      // Theme changes only the particle palette, not the underlying motion or shape.
       if(id<14.0){
-        // Loops that all pass through one shared knot, like a strange attractor
         float t=fract(a_seed.x+T*(.018+.012*hash(id+3.0)))*6.28318;
         float a=id*2.4+sin(T*.07+id)*.35;
         float b=(hash(id+1.0)-.5)*1.5+sin(T*.09+id*1.7)*.2;
@@ -1098,7 +1089,6 @@ if ('IntersectionObserver' in window) {
         p+=g*spread;
         alpha=mix(.36,.09,k);
       } else if(id<18.0){
-        // Tilted orbit rings
         float n=id-14.0;
         float t=a_seed.x*6.28318+T*(.09+.025*n);
         float R=.55+.17*n;
@@ -1106,13 +1096,11 @@ if ('IntersectionObserver' in window) {
         p+=g*mix(.008,.10,k*k);
         alpha=.20;
       } else if(id>18.5){
-        // Glowing heart that thins out gradually
         p=g*(.035+.20*k*k);
         float c=T*.4/(.3+length(p));
         p.xz=mat2(cos(c),sin(c),-sin(c),cos(c))*p.xz;
         alpha=.17;
       } else {
-        // Loose dust swirling around the whole shape
         float R=.15+pow(r1,.7)*1.65;
         float t=a_seed.x*6.28318+T*.11/(.35+R)+R*2.2;
         p=vec3(cos(t)*R,noise.y*(.95-R*.3),sin(t)*R);
@@ -1120,8 +1108,6 @@ if ('IntersectionObserver' in window) {
         size=.8+k;
       }
 
-      // Keep the light particle membrane circular in screen space on every viewport.
-      // The dark composition keeps its original slightly flattened silhouette.
       p.y*=.82;
       float yaw=T*.055+u_mouse.x*.6, tilt=.42+sin(T*.08)*.09-u_mouse.y*.35;
       p.xz=mat2(cos(yaw),sin(yaw),-sin(yaw),cos(yaw))*p.xz;
@@ -1134,7 +1120,6 @@ if ('IntersectionObserver' in window) {
       vec2 off=(q-u_mouse)*asp;
       float dist=length(off);
       float influence=exp(-dist*dist*(u_theme<0.5?5.2:7.0))*u_hover;
-      // Particles bend into a rotating flow around the pointer, then peel away.
       float wrap=exp(-pow((dist-.27)/.16,2.0))*u_hover;
       float spin=influence*(u_theme<0.5?3.25:2.15);
       off=mat2(cos(spin),sin(spin),-sin(spin),cos(spin))*off;
@@ -1144,7 +1129,6 @@ if ('IntersectionObserver' in window) {
       gl_Position.xy=q;
       gl_PointSize=size*depth*u_ratio*1.35;
       v_alpha=alpha*(.65+.35*depth);
-      // Blue-white particles in light mode; restrained silver particles in dark mode.
       float warm=id<18.0?step(.5,fract(id*.5)):step(.45,hash(r2*71.3+r1));
       vec3 blue=mix(vec3(.10,.34,.78),vec3(.40,.70,1.0),.35+.55*k);
       vec3 silver=mix(vec3(.55,.58,.65),vec3(1.0,1.0,1.0),.35+.55*k);
@@ -1229,7 +1213,6 @@ if ('IntersectionObserver' in window) {
   if(!reduceMotion)raf=requestAnimationFrame(loop);
 })();
 
-// Header starts airy, then gains a stronger frosted-glass blur as the page scrolls.
 (() => {
   const header = document.querySelector('header');
   if (!header) return;
@@ -1238,7 +1221,6 @@ if ('IntersectionObserver' in window) {
   window.addEventListener('scroll', update, {passive:true});
 })();
 
-// Cursor-driven motion
 (() => {
   if (matchMedia('(prefers-reduced-motion: reduce)').matches || !matchMedia('(hover: hover)').matches) return;
   const tilt=(sel,deg,lift)=>document.querySelectorAll(sel).forEach(el=>{

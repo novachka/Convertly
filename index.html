@@ -706,16 +706,180 @@ button.gbtn{transition:translate .2s ease-out,transform .25s ease,box-shadow .3s
   .uploadicon{animation:float17 4s ease-in-out infinite}
 }
 @keyframes float17{50%{translate:0 -7px}}
+
+
+/* Convertly light glass theme: blue atmosphere, frosted surfaces, and soft depth. */
+body:not([data-theme="dark"]){
+  color:#17243b;
+  background:
+    radial-gradient(ellipse at 50% -18%,rgba(72,145,255,.17),transparent 43%),
+    radial-gradient(ellipse at 7% 48%,rgba(89,165,255,.10),transparent 34%),
+    radial-gradient(ellipse at 94% 72%,rgba(108,176,255,.10),transparent 31%),
+    #f4f8ff;
+}
+body:not([data-theme="dark"]) header{
+  background:rgba(247,250,255,.58);border-bottom:1px solid rgba(75,119,183,.13);
+  box-shadow:0 10px 38px rgba(49,91,150,.08);backdrop-filter:blur(28px) saturate(155%);
+  -webkit-backdrop-filter:blur(28px) saturate(155%);
+}
+body:not([data-theme="dark"]) .brand{color:#172b49}
+body:not([data-theme="dark"]) .logo{background:linear-gradient(145deg,#65adff,#2869d9);color:#fff;box-shadow:0 7px 24px rgba(54,127,226,.24)}
+body:not([data-theme="dark"]) nav{color:rgba(37,62,99,.72)}
+body:not([data-theme="dark"]) nav a:hover{color:#236bd0}
+body:not([data-theme="dark"]) .navbtn{
+  color:#214d85;background:rgba(255,255,255,.58);border-color:rgba(76,130,205,.18);
+  backdrop-filter:blur(18px);-webkit-backdrop-filter:blur(18px)
+}
+body:not([data-theme="dark"]) .navbtn:hover{background:rgba(226,240,255,.82);border-color:rgba(65,133,220,.38);box-shadow:0 0 24px rgba(67,137,224,.15)}
+body:not([data-theme="dark"]) .theme-toggle{
+  display:inline-flex;align-items:center;gap:8px;padding:8px 12px;border-radius:999px;
+  color:#24558e;background:rgba(255,255,255,.58);border:1px solid rgba(76,130,205,.2);
+  box-shadow:inset 0 1px 0 rgba(255,255,255,.85),0 5px 18px rgba(53,103,168,.07);
+  backdrop-filter:blur(18px);-webkit-backdrop-filter:blur(18px);font-size:12px;font-weight:700
+}
+body[data-theme="dark"] .theme-toggle{
+  display:inline-flex;align-items:center;gap:8px;padding:8px 12px;border-radius:999px;
+  color:#e9efff;background:rgba(255,255,255,.07);border:1px solid rgba(255,255,255,.14);
+  box-shadow:inset 0 1px 0 rgba(255,255,255,.09),0 5px 18px rgba(0,0,0,.12);
+  backdrop-filter:blur(18px);-webkit-backdrop-filter:blur(18px);font-size:12px;font-weight:700
+}
+.theme-toggle:hover{transform:translateY(-1px)}.theme-icon{font-size:15px;line-height:1}
+body:not([data-theme="dark"]) .eyebrow{background:rgba(67,139,231,.09);color:#286ec5;border:1px solid rgba(67,139,231,.16);backdrop-filter:blur(14px)}
+body:not([data-theme="dark"]) .eyebrow i{background:#3989ed;box-shadow:0 0 12px rgba(57,137,237,.5)}
+body:not([data-theme="dark"]) h1{color:#172944}
+body:not([data-theme="dark"]) .gradient{background:linear-gradient(100deg,#2476dc,#48a9f7 58%,#6479e9);-webkit-background-clip:text;background-clip:text;color:transparent}
+body:not([data-theme="dark"]) .sub{color:#6e7f98}
+body:not([data-theme="dark"]) .converter,body:not([data-theme="dark"]) .info-card,body:not([data-theme="dark"]) .step,body:not([data-theme="dark"]) .format-panel,body:not([data-theme="dark"]) .about-panel{
+  background:linear-gradient(145deg,rgba(255,255,255,.78),rgba(245,249,255,.58)) !important;
+  border:1px solid rgba(105,145,198,.20) !important;
+  box-shadow:0 25px 75px rgba(44,87,145,.10),inset 0 1px 0 rgba(255,255,255,.88) !important;
+  backdrop-filter:blur(30px) saturate(145%) !important;-webkit-backdrop-filter:blur(30px) saturate(145%) !important
+}
+body:not([data-theme="dark"]) .converter:hover,body:not([data-theme="dark"]) .info-card:hover,body:not([data-theme="dark"]) .step:hover{border-color:rgba(67,137,220,.34) !important;box-shadow:0 28px 80px rgba(44,87,145,.14),0 0 28px rgba(74,147,235,.07) !important}
+body:not([data-theme="dark"]) .tabs{border-color:rgba(75,119,183,.15)}
+body:not([data-theme="dark"]) .tab{color:#7788a1}
+body:not([data-theme="dark"]) .tab.active{background:rgba(64,137,225,.12);color:#236dc8}
+body:not([data-theme="dark"]) .tab:hover{color:#236dc8}
+body:not([data-theme="dark"]) .dropzone{background:linear-gradient(145deg,rgba(255,255,255,.68),rgba(235,244,255,.52)) !important;border-color:rgba(67,137,220,.32);backdrop-filter:blur(22px) saturate(145%)}
+body:not([data-theme="dark"]) .dropzone:hover{border-color:rgba(45,126,220,.62);box-shadow:inset 0 0 35px rgba(74,147,235,.06),0 0 25px rgba(74,147,235,.09)}
+body:not([data-theme="dark"]) .dropzone.drag{background:rgba(213,233,255,.72) !important;border-color:#438fe8}
+body:not([data-theme="dark"]) .uploadicon{background:rgba(61,139,231,.12);color:#2877d5}
+body:not([data-theme="dark"]) .dropzone h3{color:#1c3454}
+body:not([data-theme="dark"]) .dropzone p,body:not([data-theme="dark"]) .hint{color:#8292a9}
+body:not([data-theme="dark"]) .browse,body:not([data-theme="dark"]) .convert{color:#fff;background:linear-gradient(110deg,#398fe9,#2867d1);box-shadow:0 7px 22px rgba(48,119,207,.22)}
+body:not([data-theme="dark"]) .browse:hover,body:not([data-theme="dark"]) .convert:hover{background:linear-gradient(110deg,#4da4f5,#3478df);box-shadow:0 0 20px rgba(59,139,228,.28),0 0 42px rgba(59,139,228,.13)}
+body:not([data-theme="dark"]) .file{background:rgba(255,255,255,.58);border-color:rgba(105,145,198,.2)}
+body:not([data-theme="dark"]) .fileicon,body:not([data-theme="dark"]) .featicon{background:rgba(65,137,225,.09);border-color:rgba(76,130,205,.17);color:#347dcc}
+body:not([data-theme="dark"]) .filename{color:#233a59}body:not([data-theme="dark"]) .filesize{color:#8392a8}
+body:not([data-theme="dark"]) .field label{color:#71839c}
+body:not([data-theme="dark"]) .field select{color:#263d5d;background:rgba(255,255,255,.68);border-color:rgba(105,145,198,.23)}
+body:not([data-theme="dark"]) .field select:focus{border-color:#68a4eb;box-shadow:0 0 0 3px rgba(58,133,222,.12)}
+body:not([data-theme="dark"]) .field select option{background:#fff;color:#263d5d}
+body:not([data-theme="dark"]) .status{background:rgba(255,255,255,.54);border-color:rgba(105,145,198,.2)}
+body:not([data-theme="dark"]) .statusline{color:#344c6d}
+body:not([data-theme="dark"]) .track{background:rgba(62,112,178,.12)}
+body:not([data-theme="dark"]) .bar{background:linear-gradient(90deg,#398fe9,#7ab8ff)}
+body:not([data-theme="dark"]) .result{background:rgba(37,174,129,.08);border-color:rgba(37,174,129,.2)}
+body:not([data-theme="dark"]) .result strong{color:#16845f}body:not([data-theme="dark"]) .result small{color:#668f81}
+body:not([data-theme="dark"]) .download{background:#15996d;color:#fff}
+body:not([data-theme="dark"]) .feature{color:#263d5d}body:not([data-theme="dark"]) .feature b{color:#2b4262}body:not([data-theme="dark"]) .feature span{color:#8191a7}
+body:not([data-theme="dark"]) .section-kicker{color:#347dcc}body:not([data-theme="dark"]) .section-head h2{color:#203958}body:not([data-theme="dark"]) .section-head p{color:#7789a1}
+body:not([data-theme="dark"]) .info-card h3,body:not([data-theme="dark"]) .step h3{color:#263e5e}
+body:not([data-theme="dark"]) .info-card p,body:not([data-theme="dark"]) .step p,body:not([data-theme="dark"]) .format-group p{color:#7789a1}
+body:not([data-theme="dark"]) .stepnum{color:#347dcc;background:rgba(65,137,225,.1)}
+body:not([data-theme="dark"]) .format-group h3{color:#2b4262}
+body:not([data-theme="dark"]) .about-panel{background:linear-gradient(125deg,rgba(215,234,255,.72),rgba(255,255,255,.66) 68%) !important;border-color:rgba(85,145,216,.2) !important}
+body:not([data-theme="dark"]) .about-panel h2{color:#203958}body:not([data-theme="dark"]) .about-panel p{color:#71839c}
+body:not([data-theme="dark"]) .about-mark{background:linear-gradient(145deg,#5aa8f5,#286bd1) !important;box-shadow:0 12px 45px rgba(56,130,216,.18)}
+body:not([data-theme="dark"]) footer{border-color:rgba(75,119,183,.16);color:#8292a9}
+body:not([data-theme="dark"]) footer span:last-child{color:#91a0b4}
+body:not([data-theme="dark"]) ::selection{background:rgba(68,143,230,.22);color:#17375d}
+body:not([data-theme="dark"]) button.gbtn{background:rgba(255,255,255,.72) !important;color:#244a78 !important;box-shadow:inset 0 1px 0 rgba(255,255,255,.95),0 8px 24px rgba(52,101,160,.12) !important}
+body:not([data-theme="dark"]) button.gbtn::before{background:conic-gradient(from var(--convert-angle),rgba(65,137,225,.12) 0 200deg,#398fe9 255deg,rgba(91,166,245,.75) 290deg,rgba(65,137,225,.12) 335deg)}
+body:not([data-theme="dark"]) .gbtn .orb{background:linear-gradient(145deg,#398fe9,#286bd1);color:#fff}
+body:not([data-theme="dark"]) .cursor-ring{border-color:rgba(43,115,194,.5)}
+#particleField{
+  position:fixed;inset:0;width:100%;height:100%;z-index:0;
+  pointer-events:none;opacity:.78;mix-blend-mode:screen;
+}
+body:not([data-theme="dark"]) #particleField{
+  opacity:.92;mix-blend-mode:multiply;
+}
+body[data-theme="dark"] #particleField{opacity:.68;mix-blend-mode:screen}
+@media(max-width:650px){.theme-toggle{padding:7px 9px !important}.theme-label{display:none}nav{gap:8px}}
+@media(prefers-reduced-motion:reduce){#particleField{opacity:.45}}
+
+
+/* V19 fixes: crisp white light navigation, readable icons, and calm button hover. */
+body:not([data-theme="dark"]) header{
+  background:rgba(255,255,255,.88) !important;
+  border-bottom:1px solid rgba(67,125,194,.14) !important;
+  box-shadow:0 8px 30px rgba(45,91,150,.09) !important;
+  backdrop-filter:blur(26px) saturate(150%) !important;
+  -webkit-backdrop-filter:blur(26px) saturate(150%) !important;
+}
+body:not([data-theme="dark"]) .brand,
+body:not([data-theme="dark"]) .brand svg{color:#17385f}
+body:not([data-theme="dark"]) .logo{color:#fff !important}
+body:not([data-theme="dark"]) nav{color:#49627f}
+body:not([data-theme="dark"]) nav a{color:#49627f}
+body:not([data-theme="dark"]) nav a:hover{color:#176bc5}
+body:not([data-theme="dark"]) .theme-toggle{
+  color:#24558e !important;
+  background:#fff !important;
+  border:1px solid rgba(54,119,196,.25) !important;
+}
+body:not([data-theme="dark"]) .theme-toggle .theme-icon{color:#2477d2 !important}
+body:not([data-theme="dark"]) .navbtn.gbtn{
+  color:#244a78 !important;
+  background:rgba(255,255,255,.96) !important;
+  border-color:rgba(63,126,198,.25) !important;
+}
+body:not([data-theme="dark"]) .gbtn .orb{
+  color:#fff !important;
+  background:linear-gradient(145deg,#398fe9,#286bd1) !important;
+}
+body:not([data-theme="dark"]) .uploadicon,
+body:not([data-theme="dark"]) .fileicon,
+body:not([data-theme="dark"]) .featicon{color:#2676cf !important}
+body:not([data-theme="dark"]) .featicon{background:rgba(65,137,225,.10) !important}
+body:not([data-theme="dark"]) .browse.gbtn,
+body:not([data-theme="dark"]) .convert.gbtn{
+  color:#fff !important;
+  background:linear-gradient(110deg,#398fe9,#2867d1) !important;
+}
+body:not([data-theme="dark"]) .browse.gbtn:hover,
+body:not([data-theme="dark"]) .convert.gbtn:hover,
+body:not([data-theme="dark"]) .navbtn.gbtn:hover{
+  color:#fff !important;
+  background:linear-gradient(110deg,#398fe9,#2867d1) !important;
+  border-color:rgba(39,111,194,.38) !important;
+  box-shadow:0 8px 22px rgba(48,119,207,.20) !important;
+  transform:translateY(-1px) !important;
+}
+body:not([data-theme="dark"]) .browse.gbtn:hover .orb,
+body:not([data-theme="dark"]) .convert.gbtn:hover .orb,
+body:not([data-theme="dark"]) .navbtn.gbtn:hover .orb{
+  background:linear-gradient(145deg,#286bd1,#1e5bb5) !important;
+}
+body:not([data-theme="dark"]) .theme-toggle:hover{
+  background:#f2f7ff !important;
+  box-shadow:0 5px 16px rgba(53,103,168,.10) !important;
+}
+button.gbtn{transition:box-shadow .25s ease,background .25s ease,border-color .25s ease !important}
+button.gbtn:hover{translate:0 0 !important}
+button.gbtn:active{transform:scale(.99) !important}
+
 </style>
 </head>
 <body>
 <canvas id="particleField" aria-hidden="true"></canvas>
 <header><div class="shell headinner">
   <div class="brand"><div class="logo"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 7v5h-5M4 17v-5h5"/><path d="M5.6 9A7 7 0 0 1 18 6l2 6M4 12l2 6a7 7 0 0 0 12.4-3"/></svg></div>convertly</div>
-  <nav><a href="#converter">Converter</a><a href="#features">Features</a><a href="#how-it-works">How it works</a><a href="#about">About</a><button class="navbtn gbtn" id="startBtn">Get started<span class="orb" aria-hidden="true"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M10 4l2 6 6 2-6 2-2 6-2-6-6-2 6-2zM18 3l.8 2.2L21 6l-2.2.8L18 9l-.8-2.2L15 6l2.2-.8z"/></svg></span></button></nav>
+  <nav><a href="#converter">Converter</a><a href="#features">Features</a><a href="#how-it-works">How it works</a><a href="#about">About</a><button class="theme-toggle" id="themeToggle" type="button" aria-label="Switch to dark theme"><span class="theme-icon" aria-hidden="true">☾</span><span class="theme-label">Dark</span></button><button class="navbtn gbtn" id="startBtn">Get started<span class="orb" aria-hidden="true"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M10 4l2 6 6 2-6 2-2 6-2-6-6-2 6-2zM18 3l.8 2.2L21 6l-2.2.8L18 9l-.8-2.2L15 6l2.2-.8z"/></svg></span></button></nav>
 </div></header>
 <main class="shell">
-  <section class="hero"><h1>Files, <span class="gradient">transformed.</span></h1><p class="sub">Convert your files in seconds. Simple, secure, and beautifully easy.</p></section>
+  <section class="hero"><h1>File conversion, <span class="gradient">made simple.</span></h1><p class="sub">Convert images and documents in seconds, right in your browser.</p></section>
   <section class="converter" id="converter">
     <div class="tabs"><button class="tab active" data-tab="all">File converter</button><button class="tab" data-tab="image">Image tools</button><button class="tab" data-tab="document">Documents</button></div>
     <div class="dropzone" id="dropzone">
@@ -763,6 +927,21 @@ button.gbtn{transition:translate .2s ease-out,transform .25s ease,box-shadow .3s
 </main>
 <footer id="about"><div class="shell foot"><span>© 2026 Convertly. Made for files that need to go places.</span><span>Simple tools. Clear results. Supported files are processed locally in this demo.</span></div></footer>
 <script>
+
+// Theme switch: light is the first-visit default; remember the user's choice.
+(() => {
+  const body=document.body,button=document.getElementById('themeToggle');
+  if(!button)return;
+  let saved=null;try{saved=localStorage.getItem('convertly-theme')}catch(e){}
+  const apply=theme=>{
+    if(theme==='dark'){body.dataset.theme='dark';button.querySelector('.theme-icon').textContent='☀';button.querySelector('.theme-label').textContent='Light';button.setAttribute('aria-label','Switch to light theme');}
+    else{body.dataset.theme='light';button.querySelector('.theme-icon').textContent='☾';button.querySelector('.theme-label').textContent='Dark';button.setAttribute('aria-label','Switch to dark theme');}
+    window.convertlyTheme=theme;
+  };
+  apply(saved==='dark'?'dark':'light');
+  button.addEventListener('click',()=>{const next=body.dataset.theme==='dark'?'light':'dark';apply(next);try{localStorage.setItem('convertly-theme',next)}catch(e){}});
+})();
+
 const input=document.getElementById('fileInput'), drop=document.getElementById('dropzone'), list=document.getElementById('filelist'), to=document.getElementById('to'), convertBtn=document.getElementById('convert');
 let files=[], outputBlob=null, outputName='converted-file';
 const fmtBytes=n=>n<1024?`${n} B`:n<1048576?`${(n/1024).toFixed(1)} KB`:`${(n/1048576).toFixed(2)} MB`;
@@ -833,19 +1012,6 @@ if ('IntersectionObserver' in window) {
   revealSections.forEach(section => section.classList.add('is-visible'));
 }
 
-// A restrained cursor-following tilt on the main actions.
-const tiltTargets = document.querySelectorAll('.browse,.convert,.navbtn,.download');
-tiltTargets.forEach(el => {
-  el.addEventListener('pointermove', e => {
-    if (e.pointerType === 'touch') return;
-    const r = el.getBoundingClientRect();
-    const x = (e.clientX - r.left) / r.width - .5;
-    const y = (e.clientY - r.top) / r.height - .5;
-    el.style.transform = `perspective(500px) rotateX(${-y * 5}deg) rotateY(${x * 7}deg) translateY(-2px)`;
-  });
-  el.addEventListener('pointerleave', () => { el.style.transform = ''; });
-});
-
 
 // WebGL particle vortex: dense, continuous monochrome ribbons around a luminous core.
 (() => {
@@ -886,7 +1052,7 @@ tiltTargets.forEach(el => {
         const y=h*(.49+Math.sin(a)*(swell*.70+twist*.55)+Math.cos(a*.55+phase)*.035+p.side*.008);
         const alpha=.12+p.seed*.38;
         const size=.45+p.seed*1.05;
-        ctx.fillStyle=`rgba(238,241,248,${alpha})`;
+        ctx.fillStyle=document.body.dataset.theme==='dark'?`rgba(238,241,248,${alpha})`:`rgba(67,139,231,${alpha})`;
         ctx.beginPath();ctx.arc(x,y,size,0,Math.PI*2);ctx.fill();
       }
       if(!reduceMotion)raf=requestAnimationFrame(draw);
@@ -900,7 +1066,7 @@ tiltTargets.forEach(el => {
   const vertex = `
     precision highp float;
     attribute vec4 a_seed;
-    uniform float u_time, u_aspect, u_ratio;
+    uniform float u_time, u_aspect, u_ratio, u_theme;
     uniform vec2 u_mouse;
     uniform float u_hover;
     varying float v_alpha;
@@ -915,6 +1081,8 @@ tiltTargets.forEach(el => {
       vec3 g=normalize(noise+.001)*sqrt(-2.0*log(max(hash(r1*53.1+r2*7.7),.002)));
       vec3 p; float alpha, size=1.0+k*1.2;
 
+      // Use the same particle composition in both themes.
+      // Theme changes only the particle palette, not the underlying motion or shape.
       if(id<14.0){
         // Loops that all pass through one shared knot, like a strange attractor
         float t=fract(a_seed.x+T*(.018+.012*hash(id+3.0)))*6.28318;
@@ -952,6 +1120,8 @@ tiltTargets.forEach(el => {
         size=.8+k;
       }
 
+      // Keep the light particle membrane circular in screen space on every viewport.
+      // The dark composition keeps its original slightly flattened silhouette.
       p.y*=.82;
       float yaw=T*.055+u_mouse.x*.6, tilt=.42+sin(T*.08)*.09-u_mouse.y*.35;
       p.xz=mat2(cos(yaw),sin(yaw),-sin(yaw),cos(yaw))*p.xz;
@@ -961,16 +1131,24 @@ tiltTargets.forEach(el => {
       vec2 q=p.xy*depth*fit;
       gl_Position=vec4(q.x*(u_aspect>1.0?1.25/u_aspect:1.0),q.y*(u_aspect>1.0?1.25:u_aspect),0.0,1.0);
       vec2 asp=vec2(u_aspect,1.0);
-      vec2 off=(gl_Position.xy-u_mouse)*asp;
-      float pull=exp(-dot(off,off)*14.0)*u_hover;
-      float sw=pull*1.6;
-      off=mat2(cos(sw),sin(sw),-sin(sw),cos(sw))*off*(1.0-pull*.25);
-      gl_Position.xy=u_mouse+off/asp;
+      vec2 off=(q-u_mouse)*asp;
+      float dist=length(off);
+      float influence=exp(-dist*dist*(u_theme<0.5?5.2:7.0))*u_hover;
+      // Particles bend into a rotating flow around the pointer, then peel away.
+      float wrap=exp(-pow((dist-.27)/.16,2.0))*u_hover;
+      float spin=influence*(u_theme<0.5?3.25:2.15);
+      off=mat2(cos(spin),sin(spin),-sin(spin),cos(spin))*off;
+      off+=normalize(off+vec2(.0001))*wrap*(u_theme<0.5?.14:.09);
+      off*=1.0-influence*.10;
+      q=u_mouse+off/asp;
+      gl_Position.xy=q;
       gl_PointSize=size*depth*u_ratio*1.35;
       v_alpha=alpha*(.65+.35*depth);
-      // warm and cool strands; additive overlap turns the dense core white
+      // Blue-white particles in light mode; restrained silver particles in dark mode.
       float warm=id<18.0?step(.5,fract(id*.5)):step(.45,hash(r2*71.3+r1));
-      v_color=mix(vec3(.16,.42,1.0),vec3(1.0,.45,.12),warm);
+      vec3 blue=mix(vec3(.10,.34,.78),vec3(.40,.70,1.0),.35+.55*k);
+      vec3 silver=mix(vec3(.55,.58,.65),vec3(1.0,1.0,1.0),.35+.55*k);
+      v_color=mix(silver,blue,1.0-u_theme);
     }`;
   const fragment = `
     precision mediump float;
@@ -1012,6 +1190,7 @@ tiltTargets.forEach(el => {
   const uTime=gl.getUniformLocation(program,'u_time');
   const uAspect=gl.getUniformLocation(program,'u_aspect');
   const uRatio=gl.getUniformLocation(program,'u_ratio');
+  const uTheme=gl.getUniformLocation(program,'u_theme');
   gl.enable(gl.BLEND);
   gl.blendFunc(gl.SRC_ALPHA,gl.ONE);
   let raf=0;
@@ -1026,6 +1205,7 @@ tiltTargets.forEach(el => {
     mx+=(tx-mx)*.06;my+=(ty-my)*.06;mh+=(th-mh)*.05;
     gl.uniform2f(uMouse,mx,my);gl.uniform1f(uHover,mh);
     gl.uniform1f(uTime,reduceMotion?12:now*.001);
+    gl.uniform1f(uTheme,document.body.dataset.theme==='dark'?1:0);
     gl.clearColor(0,0,0,0);
     gl.clear(gl.COLOR_BUFFER_BIT);
     gl.drawArrays(gl.POINTS,0,total);
@@ -1071,14 +1251,6 @@ tiltTargets.forEach(el => {
   tilt('.info-card,.step',16,8);
   tilt('.format-panel,.about-panel',5,4);
   tilt('.converter',3,0);
-
-  document.querySelectorAll('.gbtn').forEach(b=>{
-    b.addEventListener('pointermove',e=>{
-      const r=b.getBoundingClientRect();
-      b.style.translate=`${(e.clientX-r.left-r.width/2)*.18}px ${(e.clientY-r.top-r.height/2)*.3}px`;
-    });
-    b.addEventListener('pointerleave',()=>{b.style.translate='';});
-  });
 
   const ring=document.createElement('div');ring.className='cursor-ring';document.body.appendChild(ring);
   const spin=document.querySelectorAll('.orb svg,.featicon,.uploadicon,.logo,.about-mark svg');

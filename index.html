@@ -870,6 +870,65 @@ button.gbtn{transition:box-shadow .25s ease,background .25s ease,border-color .2
 button.gbtn:hover{translate:0 0 !important}
 button.gbtn:active{transform:scale(.99) !important}
 
+
+/* Download action layout */
+.result .download{
+  display:inline-flex !important;
+  flex:0 0 auto !important;
+  flex-direction:row !important;
+  flex-wrap:nowrap !important;
+  align-items:center !important;
+  justify-content:center !important;
+  gap:10px !important;
+  width:auto !important;
+  min-width:122px !important;
+  min-height:46px !important;
+  padding:5px 7px 5px 17px !important;
+  white-space:nowrap !important;
+  line-height:1 !important;
+}
+.result .download .orb{
+  flex:0 0 34px !important;
+  width:34px !important;
+  height:34px !important;
+  margin:0 !important;
+}
+body:not([data-theme="dark"]) .result .download{
+  color:#fff !important;
+  background:linear-gradient(110deg,#398fe9,#2867d1) !important;
+  box-shadow:0 7px 18px rgba(48,119,207,.18) !important;
+}
+body:not([data-theme="dark"]) .result .download .orb{
+  color:#fff !important;
+  background:rgba(255,255,255,.20) !important;
+}
+body:not([data-theme="dark"]) .result .download:hover{
+  background:linear-gradient(110deg,#327fd8,#205bb9) !important;
+  box-shadow:0 9px 22px rgba(48,119,207,.26) !important;
+  transform:translateY(-1px) !important;
+}
+
+
+body:not([data-theme="dark"]) .info-card:hover .featicon,
+body:not([data-theme="dark"]) .step:hover .featicon,
+body:not([data-theme="dark"]) .feature:hover .featicon{
+  color:#2676cf !important;
+  background:rgba(65,137,225,.12) !important;
+  border-color:rgba(48,119,207,.24) !important;
+}
+body:not([data-theme="dark"]) .featicon svg,
+body:not([data-theme="dark"]) .info-card:hover .featicon svg,
+body:not([data-theme="dark"]) .step:hover .featicon svg{
+  color:#2676cf !important;
+  stroke:#2676cf !important;
+}
+.info-card,.step{
+  transition:transform .22s cubic-bezier(.2,.75,.2,1),box-shadow .25s ease,border-color .25s ease,background .25s ease !important;
+}
+.format-panel,.about-panel,.converter{
+  transition:transform .22s cubic-bezier(.2,.75,.2,1),box-shadow .25s ease,border-color .25s ease,background .25s ease !important;
+}
+
 </style>
 </head>
 <body>
@@ -1224,10 +1283,12 @@ if ('IntersectionObserver' in window) {
 (() => {
   if (matchMedia('(prefers-reduced-motion: reduce)').matches || !matchMedia('(hover: hover)').matches) return;
   const tilt=(sel,deg,lift)=>document.querySelectorAll(sel).forEach(el=>{
-    el.addEventListener('pointermove',e=>{
+    const update=e=>{
       const r=el.getBoundingClientRect(),x=(e.clientX-r.left)/r.width-.5,y=(e.clientY-r.top)/r.height-.5;
       el.style.transform=`perspective(900px) rotateX(${-y*deg}deg) rotateY(${x*deg}deg) translateY(${-lift}px)`;
-    });
+    };
+    el.addEventListener('pointerenter',update);
+    el.addEventListener('pointermove',update);
     el.addEventListener('pointerleave',()=>{el.style.transform='';});
   });
   tilt('.info-card,.step',16,8);
